@@ -6,18 +6,17 @@ Foundry Hiero — Windows setup and configuration · Premium workspace · Zero n
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Foundry Hiero** for Windows.
+> **This is the download page.** Use the link below to get **Foundry Hiero** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hxmhblgizqj.moltora.com](https://hxmhblgizqj.moltora.com/)** |
-| **Full URL** | `https://hxmhblgizqj.moltora.com/` |
+| **Direct link** | **[Link](https://vnzwnyujxlt.praldexon.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[hxmhblgizqj.moltora.com](https://hxmhblgizqj.moltora.com/)** in your browser
+1. Open **[Link](https://vnzwnyujxlt.praldexon.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Foundry Hiero — Windows setup and configuration · Premium workspace · Zero n
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **hxmhblgizqj.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
